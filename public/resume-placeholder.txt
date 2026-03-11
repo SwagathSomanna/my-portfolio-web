@@ -1,0 +1,2 @@
+Place your resume PDF here as "resume.pdf" for the Download Resume button to work.
+The Hero section links to /resume.pdf.
